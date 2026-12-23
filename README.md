@@ -40,41 +40,6 @@ I enjoy exploring new technologies, developing applications, and continuously im
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-## Featured Projects
-
-### FlowOps - Visual Workflow Automation Platform
-
-A full-stack platform for visually designing and executing automated workflows.
-
-- Node-based workflow builder using React Flow.
-- Backend execution engine using FastAPI.
-- Workflow validation and execution tracking.
-- PostgreSQL database integration.
-- Authentication and webhook triggers.
-
-**Tech:** React, FastAPI, PostgreSQL, SQLAlchemy, React Flow.
-
-[Repository](https://github.com/AdityaPandey2004/flowops) | [Live Demo](https://flowops-olive.vercel.app/)
-
-### AI Code Review Agent
-
-An AI-powered GitHub application that reviews Python pull requests and provides contextual code feedback.
-
-- GitHub App integration.
-- Python code analysis using Tree-sitter.
-- AI-powered reviews using Gemini.
-- Structured review findings.
-- Secure webhook verification and idempotent processing.
-
-**Tech:** Python, FastAPI, Gemini, GitHub API, SQLite, Tree-sitter.
-
-[Repository](https://github.com/AdityaPandey2004/ai-code-review-agent)
-
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AdityaPandey2004&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaPandey2004&layout=compact&theme=github_dark&hide_border=true)
 
 ## Let's Connect
 
